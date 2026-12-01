@@ -6,7 +6,10 @@ on:
     # only when the roster changed. Motive 2026-10-22: the city re-published
     # its Phoenix map during the day and the nightly run plus the devices'
     # 6-hour cache meant up to ~30 h before a phone saw it.
-    - cron: '0 * * * *'
+    # Minute 17, not 0 (2026-12-01): GitHub delays and drops scheduled runs
+    # queued at the top of the hour. Measured over November at '0 * * * *':
+    # 100 runs in 29.5 days, median gap 7.1 h, longest 11.6 h.
+    - cron: '17 * * * *'
   workflow_dispatch:
 
 permissions:
