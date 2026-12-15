@@ -1,5 +1,5 @@
 # https://www.chandleraz.gov/residents/transportation/traffic-engineering/red-light-photo-enforcement
-# fetched 2026-11-18T08:46:27+00:00  content_sha 18c1dacf757faa9a
+# fetched 2026-12-15T20:37:24+00:00  content_sha a853cc36308566d9
 # counts: ["12 intersections"]
 # links: ["/sites/default/files/departments/development-services/City-of-Chandler-Photo-Enforcement-Camera-Map.pdf [Photo Enforcement Camera Map]", "https://www.google.com/maps/search/?api=1&query=33.2829414%2C-111.9338928 [Map]"]
 # map_images: ["/sites/default/files/2024-10/red-light-photo-enforcement-camera.jpg [red light photo enforcement camera]"]

@@ -1,10 +1,10 @@
-# City source watch — 2026-12-14T15:59:01+00:00
+# City source watch — 2026-12-15T20:37:08+00:00
 
 - **Phoenix (school-zone schedule)**: unchanged (9 location lines)
-- **Tempe**: FETCH FAILED (stub page 29456B via chrome; stub page 29456B via safari; stub page 29456B via firefox; stub page 29455B via firefox; HTTP 403 via requests); 1 night(s) in a row
+- **Tempe**: unchanged (0 location lines)
 - **Scottsdale (police page)**: unchanged (11 location lines)
 - **Scottsdale (fixed-locations PDF)**: unchanged (11 location lines)
 - **Paradise Valley**: unchanged (6 location lines)
-- **Chandler (program page)**: unchanged (12 location lines)
+- **Chandler (program page)**: page text changed, location lines unchanged (12)
 - **Chandler (camera map PDF)**: unchanged (0 location lines)
 - **Mesa**: unchanged (23 location lines)
