@@ -1,4 +1,4 @@
-# City source watch — 2026-12-30T08:11:39+00:00
+# City source watch — 2026-12-31T08:13:32+00:00
 
 - **Phoenix (school-zone schedule)**: unchanged (9 location lines)
 - **Tempe**: unchanged (0 location lines)
